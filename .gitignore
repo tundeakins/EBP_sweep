@@ -14,6 +14,7 @@ venv/
 .ruff_cache/
 .coverage
 htmlcov/
+runs/
 
 # Editors / OS
 .vscode/
@@ -32,3 +33,6 @@ Data/
 Fig*
 ebpsweep.ipynb
 *copy.ipynb
+
+# Others
+NOTES.md
